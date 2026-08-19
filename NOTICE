@@ -1,0 +1,20 @@
+# Aurevo notices and attribution
+
+Aurevo is a modified version of [Maybe](https://github.com/maybe-finance/maybe), originally developed by Maybe Finance, Inc.
+
+- Upstream project: https://github.com/maybe-finance/maybe
+- Upstream base revision: `77b54698` (2026-08-19)
+- This project is licensed as a whole under the GNU Affero General Public License, version 3 (`AGPL-3.0-only`). The complete license text is in [`LICENSE`](./LICENSE).
+- Corresponding source for Aurevo is available at https://github.com/NovaConic/Aurevo.
+
+## Trademark notice
+
+“Maybe” is a trademark of Maybe Finance, Inc. Aurevo is not affiliated with, endorsed by, or sponsored by Maybe Finance, Inc. The Aurevo name and visual identity are independent; the original Maybe name and logo must not be used to identify this modified project.
+
+## Modification notice
+
+Aurevo was created on 2026-08-19 from the upstream revision above. Original copyright and license notices in the inherited source are retained. Modifications made by Aurevo contributors are released under AGPL-3.0-only.
+
+## Warranty
+
+Aurevo is provided without warranty, to the extent permitted by applicable law. See sections 15 and 16 of the AGPLv3 for the full warranty and liability terms.
